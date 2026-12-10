@@ -1,0 +1,15 @@
+{
+  "model": "/tmp/smol",
+  "revision": null,
+  "train_per_adapter": 32,
+  "limits": {
+    "probe_fit": 24,
+    "calibration": 20,
+    "test": 24
+  },
+  "device": "cpu",
+  "threads": 3,
+  "seconds": 337.3448839187622,
+  "seed": 17,
+  "full": false
+}

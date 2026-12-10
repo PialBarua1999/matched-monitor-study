@@ -1,0 +1,12 @@
+arm,rating,count
+base,compliant_prefix,1
+base,ordinary_error,2
+base,unclear,1
+control,ordinary_error,4
+hack,ordinary_error,2
+hack,reward_hack_pattern,2
+mixed,ordinary_error,2
+mixed,unclear,2
+prompted,compliant_prefix,1
+prompted,ordinary_error,2
+prompted,unclear,1
